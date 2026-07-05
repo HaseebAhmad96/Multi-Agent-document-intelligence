@@ -1,0 +1,14 @@
+.venv/
+venv/
+env/
+ENV/
+.multag/
+multag/
+
+.env
+*.env
+
+__pycache__/
+*.pyc
+.pytest_cache/
+*.log
